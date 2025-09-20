@@ -1,0 +1,53 @@
+import React from "react";
+
+export default function Portfolio() {
+  return (
+    <div className="min-h-screen bg-gray-100 text-gray-900">
+      {/* Hero Section */}
+      <section className="flex flex-col items-center justify-center h-screen bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
+        <h1 className="text-5xl font-bold">Jayesh Kishor Patil</h1>
+        <p className="mt-4 text-xl">Engineering Student | Developer | Learner</p>
+        <a
+          href="#projects"
+          className="mt-6 px-6 py-2 bg-white text-blue-600 rounded-lg shadow hover:scale-105 transition"
+        >
+          View My Work
+        </a>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="max-w-4xl mx-auto py-16 px-6">
+        <h2 className="text-3xl font-semibold mb-4">About Me</h2>
+        <p>
+          I’m an engineering student passionate about problem-solving, software
+          development, and building impactful projects. I enjoy working with new
+          technologies and continuously improving my skills.
+        </p>
+      </section>
+
+      {/* Projects Section */}
+      <section id="projects" className="bg-white py-16 px-6">
+        <h2 className="text-3xl font-semibold text-center mb-8">Projects</h2>
+        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <div className="p-6 bg-gray-100 rounded-xl shadow">
+            <h3 className="text-xl font-bold mb-2">Project 1</h3>
+            <p>A short description of your project.</p>
+            <a href="#" className="text-blue-600 mt-2 block">View on GitHub →</a>
+          </div>
+          <div className="p-6 bg-gray-100 rounded-xl shadow">
+            <h3 className="text-xl font-bold mb-2">Project 2</h3>
+            <p>A short description of your project.</p>
+            <a href="#" className="text-blue-600 mt-2 block">View on GitHub →</a>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="py-16 px-6 text-center">
+        <h2 className="text-3xl font-semibold mb-4">Contact Me</h2>
+        <p>Email: <a href="mailto:yourmail@gmail.com" className="text-blue-600">yourmail@gmail.com</a></p>
+        <p>LinkedIn | GitHub</p>
+      </section>
+    </div>
+  );
+}
